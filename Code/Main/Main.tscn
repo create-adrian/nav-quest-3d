@@ -5,4 +5,4 @@
 [node name="Main" type="Node" unique_id=869809111]
 
 [node name="NavQuest3D" parent="." unique_id=1663047302 instance=ExtResource("1_ffnio")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.279589, 0)
+transform = Transform3D(1, 0, 0, 0, 0.98861736, -0.1504523, 0, 0.1504523, 0.98861736, 0, 0.279589, 0)
